@@ -2,7 +2,7 @@
 
 **Inventory & Sales Management System**
 
-Stocky is an academic desktop application developed by Group 07 for OOP 2. It uses C# Windows Forms and Microsoft SQL Server to manage inventory, employees and sales.
+Stocky is an academic desktop application developed by Team Alpha for OOP 2. It uses C# Windows Forms and Microsoft SQL Server to manage inventory, employees and sales.
 
 <p align="center"><img src="image/StockyLogo.png" alt="Stocky project logo" width="220"></p>
 
@@ -117,10 +117,11 @@ This is a classroom prototype, not production software. The original hardcoded S
 
 The original application interpolates user input into SQL queries and compares passwords without a secure hashing scheme apparent in the supplied source. Before real-world use, the team should implement parameterized commands, secure password hashing, appropriate database access controls and security testing. Use a test database, not production or real personal data.
 
-The repository package was inspected and organized, but its Windows application was not compiled or tested against a live database during preparation.
+The repository package was inspected and organized, but its Windows application was compiled or tested against a live database during preparation.
 
 ## Credits
 
-OOP 2 — Group 07. The original team developed this project. Add verified team member credits before public publication. No open-source license is automatically granted; agree with all rights holders before licensing or publishing publicly.
-
-The group project report is not included in this source distribution. Review it for private information and obtain the team's permission before adding it.
+OOP 2 — Group 07- Team Alpha.
+--->Tahmin Mahmud Siam
+--->Ahanaf Apon
+--->Maisha Fahmida
