@@ -123,8 +123,23 @@ The repository package was inspected and organized, but its Windows application 
 
 ## Credits
 
-**OOP 2 — Group 07 | Team Alpha**
+This project was developed as part of the academic coursework at American International University-Bangladesh (AIUB).
 
+### Course Information
+- **Course:** CSC2210 – Object Oriented Programming 2
+- **Institution:** American International University-Bangladesh (AIUB)
+
+### Course Instructor
+**Md. Hasibul Hasan**  
+Assistant Professor  
+Department of Computer Science  
+American International University-Bangladesh (AIUB)
+
+### Group Information
+- **Group:** 07
+- **Team Name:** Team Alpha
+
+### Team Members
 - Tahmin Mahmud Siam
 - Ahanaf Apon
 - Maisha Fahmida
