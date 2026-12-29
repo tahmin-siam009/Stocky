@@ -1,3 +1,5 @@
+![Stocky Animated Banner](image/stocky-banner.gif)
+
 # Stocky
 
 **Inventory & Sales Management System**
