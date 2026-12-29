@@ -123,7 +123,8 @@ The repository package was inspected and organized, but its Windows application 
 
 ## Credits
 
-OOP 2 — Group 07- Team Alpha.
---->Tahmin Mahmud Siam
---->Ahanaf Apon
---->Maisha Fahmida
+**OOP 2 — Group 07 | Team Alpha**
+
+- Tahmin Mahmud Siam
+- Ahanaf Apon
+- Maisha Fahmida
