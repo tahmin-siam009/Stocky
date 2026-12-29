@@ -15,6 +15,56 @@ Stocky is an academic desktop application developed by Group 07 for OOP 2. It us
 - Sales reporting
 - SQL Server database integration
 
+## Application Interfaces
+
+The screenshots below show Stocky's Windows Forms interface using demonstration data. Click any screenshot to view it at full size.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Login Page</strong><br>
+      <a href="image/interfaces/01_Login_Page.png"><img src="image/interfaces/01_Login_Page.png" width="460" alt="Stocky login page"></a><br>
+      <sub>Role-based sign-in</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>Admin Dashboard</strong><br>
+      <a href="image/interfaces/02_Admin_Dashboard.png"><img src="image/interfaces/02_Admin_Dashboard.png" width="460" alt="Stocky administrator dashboard"></a><br>
+      <sub>Access to stock, sales, employees and reports</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Employee Dashboard</strong><br>
+      <a href="image/interfaces/03_Employee_Dashboard.png"><img src="image/interfaces/03_Employee_Dashboard.png" width="460" alt="Stocky employee dashboard"></a><br>
+      <sub>Employee access to stock and sales</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>Employee Management</strong><br>
+      <a href="image/interfaces/04_Employee_Management.png"><img src="image/interfaces/04_Employee_Management.png" width="460" alt="Stocky employee management interface with demonstration data"></a><br>
+      <sub>Manage example employee accounts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Stock Management</strong><br>
+      <a href="image/interfaces/05_Stock_Management.png"><img src="image/interfaces/05_Stock_Management.png" width="460" alt="Stocky inventory management screen"></a><br>
+      <sub>Manage product details and quantities</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>Sales</strong><br>
+      <a href="image/interfaces/06_Sales.png"><img src="image/interfaces/06_Sales.png" width="460" alt="Stocky sales interface"></a><br>
+      <sub>Record and manage sales transactions</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>Sales Report</strong><br>
+      <a href="image/interfaces/07_Sales_Report.png"><img src="image/interfaces/07_Sales_Report.png" width="660" alt="Stocky sales report showing example totals and date filters"></a><br>
+      <sub>Transaction totals, units sold and revenue by date range</sub>
+    </td>
+  </tr>
+</table>
+
 ## Technologies
 
 | Technology | Purpose |
